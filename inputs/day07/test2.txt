@@ -1,0 +1,11 @@
+SHOVEL is at 0,0
+WGD is between X and TDWW
+WGD is between TDWW and RHD
+RHD is between HR and CGCBFH
+HR is at 10,10
+CGCBFH is at 20,20
+QS is +197,-42 from CCQDS
+QS is between RGRW and JSSRBK
+HMRNCQ is between RGRW and JSSRBK
+CCQDS is at 11,11
+JSSRBK is at 30,30
